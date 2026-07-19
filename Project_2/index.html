@@ -36,6 +36,186 @@
         </p>
     </section>
 
+
+    
+    <section id="menu">
+        <h2>Our Menu</h2>
+    
+        <div class="menu-container">
+    
+            <div class="card">
+                <h3>Espresso</h3>
+                <p>Strong and bold coffee shot.</p>
+                <span>₹120</span>
+                <button class="cart-btn" data-name="Espresso" data-price="120">
+                    Add to Cart
+                </button>
+            </div>
+    
+            <div class="card">
+                <h3>Cappuccino</h3>
+                <p>Perfect blend of coffee and milk foam.</p>
+                <span>₹180</span>
+                <button class="cart-btn" data-name="Cappuccino" data-price="180">
+                    Add to Cart
+                </button>
+            </div>
+    
+            <div class="card">
+                <h3>Latte</h3>
+                <p>Smooth coffee with creamy milk.</p>
+                <span>₹200</span>
+                <button class="cart-btn" data-name="Latte" data-price="200">
+                    Add to Cart
+                </button>
+            </div>
+    
+            <div class="card">
+                <h3>Mocha</h3>
+                <p>Coffee mixed with chocolate delight.</p>
+                <span>₹220</span>
+                <button class="cart-btn" data-name="Mocha" data-price="220">
+                    Add to Cart
+                </button>
+            </div>
+    
+        </div>
+    </section>
+
+
+
+    <section id="cart">
+        <h2>🛒 Your Cart</h2>
+    
+        <div id="cart-items">
+    
+            <p>Your cart is empty.</p>
+    
+        </div>
+    
+        <h3>
+            Total:
+            ₹<span id="total">0</span>
+        </h3>
+    
+        <button id="checkout-btn">
+            Proceed to Checkout
+        </button>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@brewhaven.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: Lucknow, India</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Brew Haven Coffee Shop. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Checkout Popup -->
+
+<div id="checkout-modal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>Checkout</h2>
+
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter Your Name">
+
+        <input
+            type="text"
+            id="customer-phone"
+            placeholder="Phone Number">
+
+        <textarea
+            id="customer-address"
+            placeholder="Delivery Address">
+        </textarea>
+
+        <h3>Select Payment Method</h3>
+
+        <label>
+            <input type="radio"
+                   name="payment"
+                   checked>
+            Cash on Delivery
+        </label>
+
+        <label>
+            <input type="radio"
+                   name="payment">
+            UPI (Demo)
+        </label>
+
+        <label>
+            <input type="radio"
+                   name="payment">
+            Card (Demo)
+        </label>
+
+        <button id="place-order">
+            Place Order
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <script src="script.js"></script>
+
+    <header>
+        <nav>
+            <h1>Brew Haven ☕</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Fresh Coffee, Fresh Start</h2>
+        <p>Experience the rich aroma and taste of handcrafted coffee.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800" alt="Coffee Shop">
+        <p>
+            Brew Haven is your neighborhood coffee destination.
+            We serve freshly brewed coffee, delicious pastries,
+            and a warm atmosphere for everyone.
+        </p>
+    </section>
+
+
     <section id="menu">
         <h2>Our Menu</h2>
 
@@ -66,6 +246,9 @@
         </div>
     </section>
 
+
+
+
     <section id="contact">
         <h2>Contact Us</h2>
         <p>Email: info@brewhaven.com</p>
@@ -79,3 +262,5 @@
 
 </body>
 </html>
+
+-->
